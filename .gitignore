@@ -1,0 +1,10 @@
+# Build artifacts
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.out
+
+# IDE settings
+.vscode/
